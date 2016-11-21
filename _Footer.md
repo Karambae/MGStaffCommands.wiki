@@ -1,0 +1,1 @@
+This is used for help for staff and general knowledge for users. This incline allows the information to be edited as long as credit goes back to Droms for creating it.  
