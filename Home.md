@@ -2,7 +2,7 @@
 
 ## The official commands for all staff. This version is public. We have nothing to hide.
 
-> ### All Helper Commands
+> ### All Trail-Mod Commands
 - **/warn [player] [reason]** 
 _Usually for severity 1 punishments, its a simple "Please stop"_
 
@@ -21,4 +21,7 @@ _Staff can see other vanished staff_
 
 > ### All Moderator Commands
 - **/ban [player] [time] [reason]**
-_Ban a player for a specif amount of time or forver_
+_Ban a player for a specif amount of time or forever
+
+> - */find [player]*
+_Finds a player throughout the network. 
